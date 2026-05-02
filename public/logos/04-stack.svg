@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none">
+  <defs>
+    <linearGradient id="g4a" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#BEF264"/>
+      <stop offset="1" stop-color="#84CC16"/>
+    </linearGradient>
+  </defs>
+  <!-- 3 camadas (operação · engenharia · dados) formando um "S" abstrato -->
+  <path d="M14 18 H50 A6 6 0 0 1 50 30 H22 A6 6 0 0 0 22 42" stroke="url(#g4a)" stroke-width="5" stroke-linecap="round" fill="none"/>
+  <path d="M22 42 H50" stroke="url(#g4a)" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="14" cy="18" r="3" fill="#BEF264"/>
+  <circle cx="50" cy="42" r="3" fill="#65A30D"/>
+</svg>

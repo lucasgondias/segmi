@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none">
+  <defs>
+    <linearGradient id="g12" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#BEF264"/>
+      <stop offset="1" stop-color="#84CC16"/>
+    </linearGradient>
+  </defs>
+  <!-- Quadrado lime com canto inferior-direito recortado em ângulo -->
+  <path d="M8 8 H56 V40 L40 56 H8 Z" fill="url(#g12)"/>
+  <!-- Glyph interno: check sutil em carbono -->
+  <path d="M22 30 L29 37 L44 22" stroke="#0A1410" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</svg>
