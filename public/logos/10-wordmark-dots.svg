@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 80" width="260" height="80" fill="none">
-  <text x="0" y="56" font-family="Geist, Inter, system-ui, sans-serif" font-size="56" font-weight="500" letter-spacing="-2.5" fill="#E8F0EB">segmi</text>
+  <text x="0" y="56" font-family="Geist, Inter, system-ui, sans-serif" font-size="56" font-weight="500" letter-spacing="-2.5" fill="#E8F0EB">provix</text>
   <!-- Dois checkpoints sob o "i" -->
-  <circle cx="206" cy="68" r="3.5" fill="#A3E635"/>
-  <circle cx="218" cy="68" r="3.5" fill="#A3E635" opacity="0.4"/>
+  <circle cx="186" cy="68" r="3.5" fill="#A3E635"/>
+  <circle cx="198" cy="68" r="3.5" fill="#A3E635" opacity="0.4"/>
 </svg>

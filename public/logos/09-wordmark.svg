@@ -5,6 +5,6 @@
       <stop offset="1" stop-color="#65A30D"/>
     </linearGradient>
   </defs>
-  <text x="0" y="46" font-family="Geist, Inter, system-ui, sans-serif" font-size="44" font-weight="600" letter-spacing="-2" fill="#E8F0EB">segmi</text>
-  <circle cx="170" cy="46" r="6" fill="url(#g9)"/>
+  <text x="0" y="46" font-family="Geist, Inter, system-ui, sans-serif" font-size="44" font-weight="600" letter-spacing="-2" fill="#E8F0EB">provix</text>
+  <circle cx="200" cy="46" r="6" fill="url(#g9)"/>
 </svg>

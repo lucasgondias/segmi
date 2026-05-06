@@ -91,7 +91,7 @@ const v2Items: LogoSpec[] = [
   { id: "06-sigma", name: "Sigma Σ", concept: "Letra grega Σ — somatório, S grego.", pros: [], cons: [], bg: "dark" },
   { id: "07-ring", name: "Anel partido", concept: "Círculo 360° com abertura controlada.", pros: [], cons: [], bg: "lime" },
   { id: "08-bracket", name: "Bracket [S]", concept: "S envolvido em colchetes — sintaxe de código.", pros: [], cons: [], bg: "dark" },
-  { id: "09-wordmark", name: "Wordmark v1", concept: "segmi. com ponto lime simples.", pros: [], cons: [], bg: "dark", width: 200, height: 50, isWordmark: true },
+  { id: "09-wordmark", name: "Wordmark v1", concept: "provix. com ponto lime simples.", pros: [], cons: [], bg: "dark", width: 200, height: 50, isWordmark: true },
 ];
 
 /* ──────────────────────────────────────────────
@@ -105,7 +105,7 @@ const findings = [
 ];
 
 const cliches = [
-  "Azul navy/médio (~70%) — Segmi some no Google Imagens",
+  "Azul navy/médio (~70%) — Provix some no Google Imagens",
   "Verde-saúde literal (~40%) — vira 'EPI genérico'",
   "Sans neutra Open/Montserrat/Poppins (~85%) — sem voz tipográfica",
   "Escudo, capacete, cruz, alerta (~50%) — placa de sinalização industrial",
@@ -134,7 +134,7 @@ const top3 = [
     rank: "🥈",
     id: "11-mono-gap",
     name: "Monograma · S com gap",
-    why: "App icon do sistema. Mark independente com narrativa real (gap = transformação). Funciona como badge 'Conformidade Segmi' em laudos, watermark, app icon.",
+    why: "App icon do sistema. Mark independente com narrativa real (gap = transformação). Funciona como badge 'Conformidade Provix' em laudos, watermark, app icon.",
   },
   {
     rank: "🥉",
@@ -160,7 +160,7 @@ export default function LogosPage() {
             /logos · v3 · informado por pesquisa
           </span>
           <h1 className="mt-3 font-display text-4xl font-semibold tracking-tightest md:text-5xl">
-            Identidade Segmi.
+            Identidade Provix SST.
           </h1>
           <p className="mt-4 text-[15px] leading-relaxed text-ink-muted">
             Auditoria de 18 logos do setor SST BR + benchmarks de 10 marcas B2B premium
@@ -195,7 +195,7 @@ export default function LogosPage() {
               /armadilhas · clichês a evitar
             </p>
             <h3 className="mt-3 font-display text-lg font-semibold tracking-tight">
-              Onde Segmi some
+              Onde Provix some
             </h3>
             <ul className="mt-5 space-y-2 text-xs leading-snug text-ink-muted">
               {cliches.map((c) => (
@@ -380,10 +380,11 @@ function LogoCard({ logo, featured = false }: { logo: LogoSpec; featured?: boole
               <img src={`/logos/${logo.id}.svg`} alt="" className="h-9 w-9" />
               <div>
                 <p className="font-display text-base font-semibold leading-tight">
-                  segmi<span className="text-accent-400">.</span>
+                  provix<span className="text-accent-400">.</span>{" "}
+                  <span className="font-mono text-[10px] uppercase tracking-widest text-ink-muted">sst</span>
                 </p>
                 <p className="font-mono text-[10px] uppercase tracking-widest text-ink-muted">
-                  Segurança do Trabalho
+                  Saúde e Segurança Ocupacional
                 </p>
               </div>
             </>

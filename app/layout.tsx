@@ -21,9 +21,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Segmi — Conformidade sem fricção",
+  title: "Provix SST — Saúde e segurança ocupacional sob responsabilidade técnica",
   description:
-    "Segurança do trabalho com método de engenharia. Treinamentos NR, laudos técnicos, gestão SST e camada de dados pra empresas que levam compliance a sério.",
+    "Treinamentos regulamentares, laudos com ART e gestão documental de SST conduzidos por engenheiros de segurança e técnicos credenciados. Documentação aceita por MTE, INSS e auditorias internas.",
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
